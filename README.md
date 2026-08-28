@@ -1,35 +1,40 @@
-# Snake Assembler 🐍
+# Snake Assembly
 
-Ce projet est une implémentation du jeu **Snake** écrit en assembleur **RISC-V**.
+This project is an implementation of the **Snake** game written in **RISC-V** assembly.
 
 ## Compilation & Version
 
-Pour les détails complets sur la version du compilateur, 
-les dépendances et les instructions de compilation, 
-veuillez consulter le fichier PDF inclus dans ce dépôt.
+For full details on the compiler version, dependencies, and compilation instructions, please refer to the PDF file included in this repository.
 
-📄 [Voir la documentation complète (PDF)](Snake.pdf)
+[View the full documentation (PDF) about problem](Snake.pdf)
 
 ## Description
 
-Le jeu Snake classique implémenté en langage assembleur **RISC-V**.
+The classic Snake game implemented in **RISC-V** assembly language.
 
-## Solution pas à pas
+## Step-by-Step Solution
 
-Le PDF contient une description détaillée et progressive 
-de la solution du jeu :
+The PDF contains a detailed, step-by-step description of the game's implementation:
 
-- Architecture du programme
-- Gestion des entrées/sorties
-- Logique de déplacement du serpent
-- Détection des collisions
-- Gestion du score
+- Program architecture
+- Input/output management
+- Snake movement logic
+- Collision detection
+- Score management
 
-## Comment jouer
+## Skills Acquired
 
-Consultez le fichier PDF pour les instructions complètes 
-d'installation et d'exécution.
+- Low-level programming and memory management
+- Mastery of the RISC-V instruction set architecture (ISA)
+- Register manipulation, memory addressing, and bitwise operations
+- Implementation of system calls (syscalls) for I/O and timing
+- Control flow management (loops, branching, and subroutines) at the hardware level
+- Algorithmic problem solving and debugging in assembly language
 
-## Auteur
+## How to Play
+
+Please refer to the PDF file for complete installation and execution instructions.
+
+## Author
 
 PavloT01
